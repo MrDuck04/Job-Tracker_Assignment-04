@@ -1,0 +1,164 @@
+﻿<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Job Application Tracker</title>
+  <link href="https://cdn.jsdelivr.net/npm/daisyui@4.10.1/dist/full.min.css" rel="stylesheet"/>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@100..900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Navbar
+  <div class="app-navbar">
+    <span class="dot"></span>
+    Home
+  </div> -->
+
+  <!-- Main -->
+  <div class="tracker-container">
+    <!-- Title -->
+    <div style="margin-bottom:1.4rem; display:flex; align-items:center; justify-content:space-between;">
+      <div>
+        <h1 style="font-size:1.55rem; font-weight:800; color:var(--text-primary); margin:0;">Job Application Tracker</h1>
+        <p style="font-size:0.8rem; color:var(--text-muted); margin:0.25rem 0 0;">Track, filter & manage your job hunt</p>
+      </div>
+    </div>
+
+    <!-- Stats -->
+    <div class="stats-grid">
+      <div class="stat-card">
+        <div class="stat-label">Total</div>
+        <div class="stat-value total" id="stat-total">0</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-label">Interview</div>
+        <div class="stat-value interview" id="stat-interview">0</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-label">Rejected</div>
+        <div class="stat-value rejected" id="stat-rejected">0</div>
+      </div>
+    </div>
+
+    <!-- Jobs Section -->
+    <div class="jobs-header">
+      <span class="jobs-title">Available Jobs</span>
+      <span class="jobs-count" id="jobs-count-label">0 jobs</span>
+    </div>
+
+    <!-- Filter Tabs -->
+    <div class="filter-tabs">
+      <button class="filter-tab active" data-filter="all" onclick="setFilter('all')">All</button>
+      <button class="filter-tab" data-filter="interview" onclick="setFilter('interview')">Interview</button>
+      <button class="filter-tab" data-filter="rejected" onclick="setFilter('rejected')">Rejected</button>
+    </div>
+
+    <!-- Job List -->
+    <div id="job-list"></div>
+
+    <!-- Empty State -->
+    <div class="empty-state" id="empty-state">
+      <svg width="56" height="56" viewBox="0 0 24 24" fill="none" stroke="#9CA3AF" stroke-width="1.2">
+        <path d="M9 12h6M9 16h6M17 21H7a2 2 0 01-2-2V5a2 2 0 012-2h7l5 5v11a2 2 0 01-2 2z"/>
+        <polyline points="13,3 13,8 18,8"/>
+      </svg>
+      <strong>No jobs available</strong>
+      <p>Check back soon for new job opportunities</p>
+    </div>
+  </div>
+
+  
+<script>
+  // ── State ──────────────────────────────────────────────────────────────────
+  let jobs = [
+    {
+      id: 1,
+      company: "Mobile First Corp",
+      role: "React Native Developer",
+      location: "Remote",
+      type: "Full-time",
+      salary: "$130,000 - $175,000",
+      desc: "Build cross-platform mobile applications using React Native. Work on products used by millions of users worldwide.",
+      status: "not-applied"
+    },
+    {
+      id: 2,
+      company: "CloudBase Inc",
+      role: "Senior Backend Engineer",
+      location: "New York",
+      type: "Full-time",
+      salary: "$150,000 - $190,000",
+      desc: "Design scalable microservices and APIs for high-traffic platforms. PostgreSQL and Kubernetes experience preferred.",
+      status: "interview"
+    },
+    {
+      id: 3,
+      company: "DesignHub Studio",
+      role: "UI/UX Designer",
+      location: "Remote",
+      type: "Contract",
+      salary: "$90,000 - $120,000",
+      desc: "Create beautiful, user-centered interfaces for our SaaS clients. Proficient in Figma is required.",
+      status: "not-applied"
+    },
+    {
+      id: 4,
+      company: "DataWave Analytics",
+      role: "Data Engineer",
+      location: "San Francisco",
+      type: "Full-time",
+      salary: "$140,000 - $165,000",
+      desc: "Build and maintain data pipelines. Experience with Apache Spark, dbt, and Airflow is a plus.",
+      status: "rejected"
+    },
+    {
+      id: 5,
+      company: "FinPulse",
+      role: "Full Stack Developer",
+      location: "Remote",
+      type: "Full-time",
+      salary: "$115,000 - $145,000",
+      desc: "Work on fintech products used by thousands of businesses. React + Node.js stack.",
+      status: "not-applied"
+    },
+    {
+      id: 6,
+      company: "Healthify AI",
+      role: "Machine Learning Engineer",
+      location: "Boston",
+      type: "Full-time",
+      salary: "$155,000 - $200,000",
+      desc: "Apply ML techniques to health data to improve patient outcomes. Python, TensorFlow, and PyTorch experience needed.",
+      status: "not-applied"
+    },
+    {
+      id: 7,
+      company: "OpenTrack",
+      role: "DevOps Engineer",
+      location: "Remote",
+      type: "Contract",
+      salary: "$100,000 - $130,000",
+      desc: "Maintain CI/CD pipelines, manage cloud infrastructure on AWS, and ensure 99.9% uptime.",
+      status: "not-applied"
+    },
+    {
+      id: 8,
+      company: "Nexus Media",
+      role: "Frontend Developer",
+      location: "Austin",
+      type: "Full-time",
+      salary: "$105,000 - $135,000",
+      desc: "Build responsive web interfaces for digital media platforms. React, TypeScript, and GraphQL.",
+      status: "not-applied"
+    }
+  ];
+
+  let currentFilter = 'all';
+</script>
+<script src="script.js"></script>
+</body>
+</html>
+
