@@ -1,5 +1,5 @@
   :root {
-    --accent: #4F46E5;
+    --accent: #3B82F6;
     --accent-soft: #EEF2FF;
     --interview: #059669;
     --interview-soft: #ECFDF5;
@@ -12,7 +12,8 @@
     --border: #E5E7EB;
   }
 
-  * { box-sizing: border-box; }
+  * { box-sizing: border-box;
+      margin: 0; }
 
   .app-navbar .dot {
   width: 8px; height: 8px;
@@ -105,7 +106,8 @@
   /* Jobs section */
   .jobs-header {
     display: flex;
-    align-items: center;
+    flex-direction: column;
+    
     justify-content: space-between;
     margin-bottom: 0.85rem;
   }
@@ -114,6 +116,7 @@
     font-family: 'geist', sans-serif;
     font-size: 1.05rem;
     font-weight: 700;
+    text-align: center;
   }
 
   .jobs-count {
@@ -126,7 +129,14 @@
   .filter-tabs {
     display: flex;
     gap: 0.4rem;
-    margin-bottom: 1rem;
+    
+  }
+
+  .jobs-filter-controls{
+    display: flex;
+    align-items: center;
+    width: 100%;
+    justify-content: space-between;
   }
 
   .filter-tab {
@@ -222,6 +232,7 @@
     background: #F3F4F6;
     color: #6B7280;
     border: 1px solid #E5E7EB;
+    display: block;
   }
 
   .status-badge.interview {

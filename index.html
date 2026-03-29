@@ -22,7 +22,7 @@
     <div style="margin-bottom:1.4rem; display:flex; align-items:center; justify-content:space-between;">
       <div>
         <h1 style="font-size:1.55rem; font-weight:800; color:var(--text-primary); margin:0;">Job Application Tracker</h1>
-        <p style="font-size:0.8rem; color:var(--text-muted); margin:0.25rem 0 0;">Track, filter & manage your job hunt</p>
+
       </div>
     </div>
 
@@ -41,19 +41,22 @@
         <div class="stat-value rejected" id="stat-rejected">0</div>
       </div>
     </div>
-
+    
     <!-- Jobs Section -->
-    <div class="jobs-header">
-      <span class="jobs-title">Available Jobs</span>
-      <span class="jobs-count" id="jobs-count-label">0 jobs</span>
-
+<div class="jobs-header">
+  <!--Job  filter controls-->
+  <section class   =  "jobs-filter-controls">
+    <span class="jobs-title">Available Jobs</span>
+    <span class="jobs-count" id="jobs-count-label">0 Jobs</span>
+  </section>
     <!-- Filter Tabs -->
     <div class="filter-tabs">
       <button class="filter-tab active" data-filter="all" onclick="setFilter('all')">All</button>
       <button class="filter-tab" data-filter="interview" onclick="setFilter('interview')">Interview</button>
       <button class="filter-tab" data-filter="rejected" onclick="setFilter('rejected')">Rejected</button>
     </div>
-
+    
+    
     <!-- Job List -->
     <div id="job-list"></div>
 

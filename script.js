@@ -41,7 +41,9 @@ function updateStats() {
           <div class="job-role">${job.role}</div>
         </div>
         <div>
-        <button class = "btn-delete" onclick = "deleteJob(${job.id})">X</button>
+        <button class = "btn-delete" onclick = "deleteJob(${job.id})">
+          <img>
+        </button>
         </div>
       </div>
       <div class="job-meta">
@@ -53,7 +55,7 @@ function updateStats() {
       </div>
 
       <div class = "status-badge ${job.status}">
-      ${job.status === 'interview' ? 'Interview' : job.status === 'rejected' ? 'Rejected' : 'Not Applied'}
+      ${job.status === 'not-applied' ? 'Not Applied' : job.status === 'interview' ? 'Interview' : 'Rejected'}
       </div>
 
       <div class="job-desc">${job.desc}</div>
