@@ -14,6 +14,15 @@
 
   * { box-sizing: border-box; }
 
+  .app-navbar .dot {
+  width: 8px; height: 8px;
+  background: var(--accent);
+  border-radius: 50%;
+  display: inline-block;
+}
+
+
+
   body {
     font-family: 'DM Sans', sans-serif;
     background-color: var(--page-bg);
@@ -332,6 +341,6 @@
 }
 
 
-.job-card.not-applied { border-right: 4px solid #D1D5DB; } /* grey */
-.job-card.interview   { border-right: 4px solid #059669; } /* green */
-.job-card.rejected    { border-right: 4px solid #DC2626; } /* red */
+.job-card.not-applied { border-left: 4px solid #D1D5DB; } /* grey */
+.job-card.interview   { border-left: 4px solid #059669; } /* green */
+.job-card.rejected    { border-left: 4px solid #DC2626; } /* red */
